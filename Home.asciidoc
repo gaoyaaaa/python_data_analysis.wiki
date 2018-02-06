@@ -1,4 +1,5 @@
 Welcome to the python_data_analysis wiki!
+课名：python数据分析——基础技术篇
 Python数据分析概述
 一、主要内容：
   1、数据分析的含义与目标
@@ -65,3 +66,14 @@ Python数据分析概述
    lst.sum
    lst.sum(axis=0)  #axis=0按行求和，axis=1按列求和，axis表示深入程度，越大深入程度越高
    lst.max()
+   lst1+lst2
+   lst1-lst2
+   lst1/lst2
+   lst1**2
+   np.dot(lst1.shape([2,2],lst2.reshape([2,2])))  #点乘
+   np.concatenate(lst1,lst2)  #追加
+   np.vstack(lst1,lst2)  #上下追加
+   np.hstack(lst1,lst2) 
+   np.split(lst1,2)  #把数组分成2个
+   np.copy(lst1)     #复制
+3、线性方程组的计算
