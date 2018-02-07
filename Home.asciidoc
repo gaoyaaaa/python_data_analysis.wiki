@@ -186,5 +186,12 @@ Python数据分析概述
   pd.pivot_table(df4,values='D',index=['A','B'],columns=['C'])  #生成数据透视表
 
 5、时间序列，绘图和文件
-  
+   #time series 
+  t_exam = pd.date_range('20170301',periods=10,freq='S') #freq=‘S’表示秒
+   #file
+   df6 = pd.read_csv("./data/test.csv")
+   df7 = pd.read_excel("./data/test.xlsx",'sheet1')  #读入
+   df6.to_csv("./data/test2.csv")  #保存python中的文件,csv格式
+   df7.to_excel("./data/test2.xlsx") #保存成Excel格式
+     
   
