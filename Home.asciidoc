@@ -82,7 +82,7 @@ Python数据分析概述
    fft
    np.coeecoef(lst)  #相关系数计算
 
-三、matplotlib 绘图库
+三、matplotlib 绘图库(http://blog.csdn.net/wizardforcel/article/details/54407212)
    官网：www.matplotlib.org
 1、Line(此部分讲解者讲解的很混乱)
    import matplorlib.pylot as plt
@@ -104,6 +104,12 @@ Python数据分析概述
    plt.axis([-1,1,-0.5,0.5])   #指定横轴纵轴的最大值最小值
    plt,show()
 
-2、
+四、scipy
+   1、积分问题
+   import scipy.integrate import quad,dblquad
+   quad(lambda x:np.exp(-x),0,np.inf)
+
+五、pandas（数据分析库）
+   
    
    
