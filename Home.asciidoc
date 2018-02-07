@@ -76,4 +76,34 @@ Python数据分析概述
    np.hstack(lst1,lst2) 
    np.split(lst1,2)  #把数组分成2个
    np.copy(lst1)     #复制
-3、线性方程组的计算
+3、线性方程组的计算linalg模块
+   from Numpy.linalg import *
+4、其他others
+   fft
+   np.coeecoef(lst)  #相关系数计算
+
+三、matplotlib 绘图库
+   官网：www.matplotlib.org
+1、Line(此部分讲解者讲解的很混乱)
+   import matplorlib.pylot as plt
+   x = np.linspace(-np.pi,np.pi,256,endpoint = True)  #endpoint 表示是否包含最后一个点,产生256个点
+   c,s = np.cos(x),np.sin(x)
+   plt.figure(l)
+   plt.plot(x,c,color = 'blue',linewidth = '-',label='COS',alpha=0.5)
+   plt.plot(x,s,"r*",label="SIN")
+   plt.title("COS & SIN")
+   ax = plt.gca()
+   ax.spines['right'].set_color('none')
+   ax.spines['top'].set_color('none')
+   ax.spines['left'].set_color('data',0)
+   ax.spines['bottom'].set_color('data',0)
+   ax.xaxis.set_ticks_position("bottom")
+   ax.yaxis.set_ticks_position("left")
+   plt.legend(loc="upper left") #图例的位置
+   plt.grid()  #网格线
+   plt.axis([-1,1,-0.5,0.5])   #指定横轴纵轴的最大值最小值
+   plt,show()
+
+2、
+   
+   
